@@ -4,6 +4,7 @@ add_llvm_component_library(LLVMTransformUtils
   ASanStackFrameLayout.cpp
   AssumeBundleBuilder.cpp
   BasicBlockUtils.cpp
+  BitwiseShift.cpp
   BreakCriticalEdges.cpp
   BuildLibCalls.cpp
   BypassSlowDivision.cpp
